@@ -538,7 +538,7 @@
 	Statistics	Statistik
 	Status Bar	Bilah Status
 	Studio cover	Sampul Studio
-	Studio handbook (sample)	Buku Panduan Studio (contoh)
+	Studio handbook	Buku Panduan Studio
 	Style Inspector	Inspektur Gaya
 	Style Set	Kumpulan Gaya
 	Style based on:	Gaya berdasarkan:
@@ -608,6 +608,14 @@
 	View State	Status Tampilan
 	Views	Tampilan
 	Watermark	Tanda Air
+	No watermark	Tanpa tanda air
+	Picture watermark	Tanda air gambar
+	Text watermark	Tanda air teks
+	Select Picture…	Pilih Gambar…
+	Washout	Pudar
+	Semitransparent	Semitransparan
+	Transparency:	Transparansi:
+	Select a picture first.	Pilih gambar terlebih dahulu.
 	Web Layout	Tata Letak Web
 	Web\nLayout	Tata Letak\nWeb
 	Web page (*.html)	Halaman web (*.html)
@@ -773,6 +781,7 @@
 	Otherwise insert:	Jika tidak, sisipkan:
 	Courtesy Title	Sapaan Kehormatan
 	First Name	Nama Depan
+	Last Modified	Terakhir Diubah
 	Last Name	Nama Belakang
 	Address	Alamat
 	State	Provinsi/Negara Bagian
@@ -2481,3 +2490,7 @@ template	Letter	Surat
 	Uruguay	Uruguay
 	Venezuela	Venezuela
 	South Africa	Afrika Selatan
+
+@id	age.nowShort	baru saja
+@plural	{n} h ago|{n} h ago	{n} jam lalu
+@plural	{n} min ago|{n} min ago	{n} mnt lalu

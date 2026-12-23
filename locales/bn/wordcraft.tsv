@@ -1149,6 +1149,7 @@ numerals	Hindi	হিন্দি
 #	Largest Only	
 #	Lasso Select	
 	Last Column	শেষ কলাম
+	Last Modified	সর্বশেষ পরিবর্তন
 #	Last Name	
 #	Last Record	
 #	Last, First; Last, First	
@@ -1764,6 +1765,14 @@ template	Letter	চিঠি
 #	Remove the control once edited	
 #	Remove the space before the punctuation	
 	Remove Watermark	জলছাপ সরান
+	No watermark	জলছাপ নেই
+	Picture watermark	ছবির জলছাপ
+	Text watermark	টেক্সট জলছাপ
+	Select Picture…	ছবি নির্বাচন করুন…
+	Washout	ফ্যাকাশে
+	Semitransparent	আংশিক স্বচ্ছ
+	Transparency:	স্বচ্ছতা:
+	Select a picture first.	আগে একটি ছবি নির্বাচন করুন।
 #	Rename Document	
 #	Reopen	
 #	Repeat as header row on each page	
@@ -2639,3 +2648,7 @@ preview	Title	শিরোনাম
 	Uruguay	উরুগুয়ে
 	Venezuela	ভেনেজুয়েলা
 	South Africa	দক্ষিণ আফ্রিকা
+
+@id	age.nowShort	এইমাত্র
+@plural	{n} h ago|{n} h ago	{n} ঘণ্টা আগে|{n} ঘণ্টা আগে
+@plural	{n} min ago|{n} min ago	{n} মিনিট আগে|{n} মিনিট আগে

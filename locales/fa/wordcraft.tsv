@@ -1110,6 +1110,7 @@ numerals	Hindi	هندی
 	Largest Only	فقط بزرگ‌ترین
 	Lasso Select	انتخاب کمندی
 	Last Column	ستون آخر
+	Last Modified	آخرین تغییر
 	Last Name	نام خانوادگی
 	Last Record	رکورد آخر
 	Last, First; Last, First	خانوادگی، نام؛ خانوادگی، نام
@@ -1703,6 +1704,13 @@ template	Letter	Letter
 	Remove the control once edited	پس از ویرایش، کنترل را حذف کن
 	Remove the space before the punctuation	فاصله پیش از نشانه‌گذاری را حذف کن
 	Remove Watermark	حذف واترمارک
+	No watermark	بدون واترمارک
+	Picture watermark	واترمارک تصویری
+	Text watermark	واترمارک متنی
+	Select Picture…	انتخاب تصویر…
+	Semitransparent	نیمه‌شفاف
+	Transparency:	شفافیت:
+	Select a picture first.	ابتدا یک تصویر انتخاب کنید.
 	Rename Document	تغییر نام سند
 	Reopen	بازگشایی
 	Repeat as header row on each page	تکرار به‌عنوان سطر سرصفحه در هر صفحه
@@ -2034,7 +2042,7 @@ template	Letter	Letter
 	Structure Actions	اقدامات ساختار
 	Structures	ساختارها
 	Studio cover	جلد Studio
-	Studio handbook (sample)	کتاب راهنمای Studio (نمونه)
+	Studio handbook	کتاب راهنمای Studio
 	Style based on:	سبک بر پایهٔ:
 	Style Inspector	بازرس سبک
 	Style name:	نام سبک:
@@ -2527,3 +2535,7 @@ preview	Title	عنوان
 	Uruguay	اروگوئه
 	Venezuela	ونزوئلا
 	South Africa	آفریقای جنوبی
+
+@id	age.nowShort	همین حالا
+@plural	{n} h ago|{n} h ago	{n} ساعت پیش|{n} ساعت پیش
+@plural	{n} min ago|{n} min ago	{n} دقیقه پیش|{n} دقیقه پیش

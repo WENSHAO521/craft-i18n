@@ -4163,6 +4163,8 @@ document scrollbar width	Wide	Ancha
 	…or paste the raw text here; # headings, - bullets	…o pega aquí el texto original; # títulos, - viñetas
 	− Page {p}	− Página {p}
 	−LOC	−LOC
+	This document's script is asking	El script de este documento pregunta
+	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	Esta solicitud procede del documento, no de PdfCraft. Introduzca una contraseña solo si confía en este documento.
 
 # Panopage (moved from WENSHAO521/psg-pdf i18n/psg/es.tsv at 593d54328): strings Panopage
 # shows that this catalog lacked. Written from the plain meaning of the English; no other
