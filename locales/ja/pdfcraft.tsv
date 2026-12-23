@@ -1669,7 +1669,7 @@ key	Home	Home
 	Low resolution	低解像度
 	Low Resolution (150 dpi)	低解像度（150 dpi）
 	LOW-CONFIDENCE WORDS	低信頼度の単語
-	Lowering this forgets the oldest files. At 0 there is no list.	Lowering this forgets the oldest files. At 0 there is no list.
+	Lowering this forgets the oldest files. At 0 there is no list.	減らすと古いファイルから忘れます。0 にすると一覧はありません。
 	Make accessible	アクセシビリティに対応
 	Make Current Properties Default	現在のプロパティを既定にする
 	Make default paper size	既定の用紙サイズに設定
@@ -2372,7 +2372,7 @@ animation effects	On	オン
 	Reasons: {reasons}	理由: {reasons}
 	Reassign	割り当て直す
 	Recent colours	最近使った色
-	Recent files to keep	Recent files to keep
+	Recent files to keep	保持する最近使ったファイルの数
 	Recipients	受信者
 	Recognize scanned text automatically	スキャンしたテキストを自動認識
 	Recognize Text	テキストを認識
@@ -4104,7 +4104,7 @@ certificate	Version	バージョン
 	Use Document Structure	ドキュメント構造を使用
 	Use Row Order	行の順序を使用
 	Vertical layout	垂直レイアウト
-	{font}, {size} pt	{font}, {size} pt
+	{font}, {size} pt	{font}、{size} pt
 	{n} lines	{n} 行
 	A bitmap image is drawn at {} ppi	ビットマップ画像は {} ppi で描画されます
 	A colour image is drawn at {} ppi	カラー画像は {} ppi で描画されます
@@ -4557,3 +4557,353 @@ certificate	Version	バージョン
 	Unit:	単位:
 	Chinese (Simplified) and English	中国語（簡体字）および英語
 	This request comes from the document, not PdfCraft. Only enter a password if you trust this document.	この要求は PdfCraft ではなく文書から送られています。この文書を信頼できる場合にのみパスワードを入力してください。
+
+# Panopage (moved from WENSHAO521/psg-pdf i18n/psg/ja.tsv at 593d54328): strings Panopage
+# shows that this catalog lacked. Written from the plain meaning of the English; no other
+# product's localisation was consulted.
+	No signature font can draw “{char}”. Use other letters, or draw or import your signature.	「{char}」を描ける署名フォントがありません。別の文字を使うか、手書きまたは画像の署名を使ってください。
+	A CMap maps a character code to a CID above 65535	CMap が文字コードを 65535 を超える CID に対応付けています
+	A graphics state has a halftone phase (HTP)	グラフィックス状態にハーフトーン位相（HTP）があります
+	A graphics state has a rendering intent that isn't a name	グラフィックス状態のレンダリングインテントが名前ではありません
+	A graphics state has a transfer function (TR)	グラフィックス状態に転送関数（TR）があります
+	A graphics state has a transfer function (TR2) other than Default	グラフィックス状態に Default 以外の転送関数（TR2）があります
+	A graphics state has the rendering intent {}, which isn't a standard one	グラフィックス状態のレンダリングインテント {} は標準のものではありません
+	A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define	グラフィックス状態が ISO 32000-1 で定義されていない描画モード {} を使っています
+	A halftone has a HalftoneName	ハーフトーンに HalftoneName があります
+	A halftone has a transfer function, which only a non-primary colorant's halftone may have	ハーフトーンに転送関数があります。転送関数を持てるのは原色以外の色材のハーフトーンだけです
+	A halftone has type {}: only types 1 and 5 are allowed	ハーフトーンのタイプが {} です。使えるのはタイプ 1 と 5 だけです
+	A halftone's HalftoneType is missing or isn't an integer	ハーフトーンの HalftoneType がないか、整数ではありません
+	A name is longer than 127 bytes	名前が 127 バイトを超えています
+	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	実数が ±3.403 × 10³⁸ の範囲外か、0 でないのに ±1.175 × 10⁻³⁸ 以内です
+	A script edited here can be at most 256 KiB long; that change wasn't made.	ここで編集できるスクリプトは 256 KiB までです。その変更は行われませんでした。
+	A string is longer than 32767 bytes	文字列が 32767 バイトを超えています
+	Accept or reject the OCR review of the other document before running OCR here	ここで OCR を実行する前に、別の文書の OCR 確認を承認するか却下してください
+	Add 3D model	3D モデルを追加
+	All releases are listed at {url}	すべてのリリースは {url} にあります
+	An integer is outside the 32-bit range	整数が 32 ビットの範囲外です
+	Beta	ベータ
+	Betas update to the newest release, beta or stable, and get new features first. Off, only stable releases are installed.	オンにするとベータ版・安定版を問わず最新のリリースにアップデートし、新機能をいち早く使えます。オフでは安定版だけをインストールします。
+	Black and white (binarize)	白黒（二値化）
+	Built-in	内蔵
+	Cancel re-read	再読み取りをキャンセル
+	Cannot auto-update this installation type. Please download manually.	この種類のインストールは自動でアップデートできません。手動でダウンロードしてください。
+	Check for updates when Pagewise starts	Pagewise の起動時にアップデートを確認
+	Checking for updates…	アップデートを確認しています…
+	Close {app}	{app} を閉じる
+	Close {app} to finish	{app} を閉じて完了
+	Columns and rows must each be 1 to 99.	列数と行数はそれぞれ 1〜99 にしてください。
+	Combine engines	エンジンを組み合わせる
+	Could not check for updates.	アップデートを確認できませんでした。
+	Couldn't start the update ({error})	アップデートを開始できませんでした（{error}）
+	Creep:	クリープ:
+	Custom calculation script:	カスタム計算スクリプト:
+	Detecting paper…	用紙を検出しています…
+	Detecting…	検出しています…
+	Development build	開発ビルド
+	Discard embedded search index	埋め込まれた検索インデックスを破棄
+	Discard external cross-references	外部相互参照を破棄
+	Downloading and installing update…	アップデートをダウンロードしてインストールしています…
+	Downloading update…	アップデートをダウンロードしています…
+	No printers match.	一致するプリンターがありません。
+	Reconnecting…	再接続しています…
+	Verifying update…	アップデートを検証しています…
+	Edit attachment description	添付ファイルの説明を編集
+	Edit description	説明を編集
+	Engine	エンジン
+	Every line set in the style chosen for a level becomes a bookmark of that level, under a new first bookmark.	レベルごとに選んだスタイルの行はすべてそのレベルのしおりになり、新しく作る最初のしおりの下に置かれます。
+	Flatten Fill & Sign	入力と署名の内容を平坦化
+	Full-side strip	辺全体のストリップ
+	Get beta updates	ベータ版の更新を受け取る
+	Import bookmarks	しおりを読み込む
+	Inherit Zoom	ズームを継承
+	Installing update…	アップデートをインストールしています…
+	Join beta	ベータに参加
+	Join the beta channel? Betas can have unfinished features and bugs. Pagewise then updates to every new beta, and to each stable release as soon as it is newer.	ベータチャンネルに参加しますか？ベータ版には未完成の機能や不具合があることがあります。Pagewise は新しいベータ版ごとに、また新しい安定版が出ればそれに更新されます。
+	Leave beta	ベータをやめる
+	Leave the beta channel? Pagewise keeps the version it has and updates again with the first stable release newer than it. It never goes back to an older version.	ベータチャンネルをやめますか？Pagewise は今のバージョンのままで、それより新しい安定版が出たときに更新されます。古いバージョンには戻りません。
+	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}	メタデータストリーム {object} は名前空間 {namespace} の接頭辞を {prefix} ではなく {written} と書いています
+	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}	メタデータストリーム {object} は名前空間 {namespace} を接頭辞 {prefix} なしで書いています
+	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	各シートのページを外側のシートよりこの量だけ多く折り目側へ寄せ、冊子を折って断裁したときに余白がそろうようにします。
+	New bookmarks from text styles…	テキストスタイルから新しいしおりを作成…
+	Only web (http, https) and email addresses open, and Pagewise asks first, as for other links.	開けるのは Web（http、https）とメールのアドレスだけで、ほかのリンクと同じく Pagewise が先に確認します。
+	Open web and email addresses written in the page text	ページの本文に書かれた Web アドレスとメールアドレスを開く
+	Optimizing… reading page {d} of {t}	最適化しています… {t} ページ中 {d} ページ目を読み込み中
+	Optimizing… reading the pages	最適化しています… ページを読み込み中
+	Pagewise can't check this signature yet: {}.	Pagewise はこの署名をまだ検証できません: {}。
+	Pagewise's checks found no problems for {level}. This is not a validator result.	Pagewise のチェックでは {level} について問題は見つかりませんでした。これは検証ツールの結果ではありません。
+	Pagewise's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.	Pagewise のチェックで {level} の問題はなくなりました。これは検証ツールの結果ではありません。変更を残すには保存してください。
+	Page Setup…	ページ設定…
+	Page properties…	ページのプロパティ…
+	Page setup dialog is not available on this system.	このシステムではページ設定ダイアログを使えません。
+	Page {} has a boundary smaller than 3 or larger than 14400 units	{} ページの境界ボックスが 3 未満か 14400 単位を超えています
+	Page {} has transparency but no device-independent blending colour space or PDF/A output intent	{} ページに透明効果がありますが、デバイス非依存の合成カラースペースも PDF/A 出力インテントもありません
+	Paste bookmarks	しおりを貼り付け
+	Pagewise website	Pagewise のウェブサイト
+	Panorama Scholarly Group website	Panorama Scholarly Group のウェブサイト
+	Prepare grouped text	グループ化したテキストを準備
+	Re-reading the page…	ページを読み取り直しています…
+	Re-reading the region…	範囲を読み取り直しています…
+	Reading the drawing for snapping…	スナップ用に図形を読み込んでいます…
+	Remove scan speckle	スキャンのごみを除去
+	Remove {standard} identification	{standard} の識別情報を削除
+	Resize panes	ペインのサイズを変更
+	Restart to Update	再起動してアップデート
+	Save or close your open work first; the update restarts the app.	先に開いている作業を保存するか閉じてください。アップデートするとアプリが再起動します。
+	Search all tools…	すべてのツールを検索…
+	Search printers	プリンターを検索
+	Search settings…	設定を検索…
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	プリンタードライバーで用紙サイズと向きを選びます。給紙トレイや印刷品質などドライバーの既定値の設定は、プロパティ…
+	Separation colour spaces named {} differ in their alternate space or tint transform	{} という名前の分版カラースペースどうしで、代替カラースペースか色合い変換が異なります
+	Show tab numbers	タブ番号を表示
+	Straighten pages scanned sideways or upside down	横向きや上下逆にスキャンしたページを正しい向きにする
+	Straighten skewed text lines	傾いたテキスト行を補正
+	Tesseract	Tesseract エンジン
+	The XMP extension schema container in metadata stream {object} holds no rdf:Bag	メタデータストリーム {object} の XMP 拡張スキーマのコンテナーに rdf:Bag がありません
+	The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag	メタデータストリーム {object} の XMP 拡張スキーマのコンテナーには rdf:Bag 1 つではなく {found} があります
+	The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry	メタデータストリーム {object} の XMP 拡張スキーマ {schema} は {item} を空の {entry} 項目で記述しています
+	The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry	メタデータストリーム {object} の XMP 拡張スキーマ {schema} は {item} を {entry} 項目なしで記述しています
+	The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry	メタデータストリーム {object} の XMP 拡張スキーマ {schema} の {entry} 項目が空です
+	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry	メタデータストリーム {object} の XMP 拡張スキーマ {schema} に {entry} 項目がありません
+	The XMP property {property} in metadata stream {object} should have the value type {type}	メタデータストリーム {object} の XMP プロパティ {property} は値の型が {type} である必要があります
+	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}	メタデータストリーム {object} の XMP プロパティ {property}（{written} と記述）は値の型が {type} である必要があります
+	The certificate of {} does not allow this many CA certificates below it (path length), so it is not used to vouch for {}.	{} の証明書は配下にこれほど多くの CA 証明書を許可していない（パス長）ため、{} の保証には使いません。
+	The certificate of {} has critical extensions Pagewise does not recognize, so it is not used to vouch for {}.	{} の証明書には Pagewise が認識できない重要な拡張があるため、{} の保証には使われません。
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	このページ数では、クリープによって一番内側のシートのページが動きすぎます。クリープを小さくしてください。
+	The document changed. Reopen Document Properties to edit the current version.	文書が変更されました。現在の版を編集するには「文書のプロパティ」を開き直してください。
+	The document isn't tagged, so none of its content is	文書にタグがないため、内容にもタグがありません
+	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line	ファイルが %PDF-1.0〜%PDF-1.7 のヘッダー行で始まっていません
+	The file header isn't followed by a comment of four bytes above 127	ファイルヘッダーの後に 127 を超える 4 バイトのコメントがありません
+	The file identifier (ID) in the trailer isn't two non-empty strings	トレーラーのファイル識別子（ID）が空でない 2 つの文字列ではありません
+	The halftone for the colorant {} has no transfer function	色材 {} のハーフトーンに転送関数がありません
+	The re-read was cancelled; the words are unchanged	再読み取りをキャンセルしました。単語は変わっていません
+	The signer's certificate has critical extensions Pagewise does not recognize ({}).	署名者の証明書に Pagewise が認識できない重要な拡張があります（{}）。
+	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary	DeviceN カラースペースの特色 {} が Colorants 辞書にありません
+	The trailer has no file identifier (ID)	トレーラーにファイル識別子（ID）がありません
+	The update could not be installed: {reason}	アップデートをインストールできませんでした: {reason}
+	The update failed unexpectedly.	アップデートが予期せず失敗しました。
+	The update is installed. Close {app} to finish; it restarts by itself.	アップデートをインストールしました。{app} を閉じると完了し、自動で再起動します。
+	The update stopped unexpectedly.	アップデートが予期せず停止しました。
+	This form has too many fields, or a field name too long, for Pagewise to read them all. Any signature among the rest is not listed, so the document is treated as signed.	このフォームはフィールドが多すぎるか、フィールド名が長すぎるため、Pagewise ではすべてを読み込めません。残りに含まれる署名は一覧に出ないため、文書は署名済みとして扱われます。
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	このスクリプトは長すぎて（{kib} KiB）ここでは編集できません。先頭だけを表示しています。スクリプトはそのまま残ります。
+	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	この署名には認証の権限がありますが、文書がこれを認証署名として指定していないため、承認署名として検証します。
+	Update and Restart	アップデートして再起動
+	Update ready. Close {app} to install it.	アップデートの準備ができました。{app} を閉じるとインストールされます。
+	What's new	新機能
+	by	×
+	by {developer}	開発元: {developer}
+	the range selects more than {limit} pages	範囲が {limit} ページを超えて選択しています
+	v{from} to {to}	v{from} から {to} へ
+	{app} updated to {version}.	{app} を {version} にアップデートしました。
+	{app} {version} follows the version chosen in the launcher, so it does not update itself.	{app} {version} はランチャーで選んだバージョンに従うため、自分ではアップデートしません。
+	{app} {version} is available with the latest features and bug fixes.	{app} {version} が公開されました。最新の機能と不具合の修正が含まれています。
+	{app} {version} is the newest version available.	{app} {version} は最新バージョンです。
+	Some content could not be read for device colour	一部のコンテンツを読み取れず、デバイスカラーの使用を確認できませんでした
+	(Only the first {n} of {total} pages fit in the request.)	（リクエストに収まったのは {total} ページ中の最初の {n} ページだけです。）
+	AI assistant settings	AI アシスタントの設定
+	AI providers aren't available in this version.	このバージョンでは AI プロバイダーを使えません。
+	API address	API のアドレス
+	API format	API の形式
+	API key	API キー
+	API version	API バージョン
+	Add a provider	プロバイダーを追加
+	Add an AI provider in Preferences > AI assistant first.	先に［環境設定 > AI アシスタント］で AI プロバイダーを追加してください。
+	Connected: the provider answered.	接続しました。プロバイダーが応答しました。
+	Couldn't reach the provider: {detail}	プロバイダーに接続できません: {detail}
+	Custom (any address)	カスタム（任意のアドレス）
+	Deployment	デプロイ
+	Edit provider	プロバイダーを編集
+	Fetch models	モデル一覧を取得
+	Found {n} models.	{n} 個のモデルが見つかりました。
+	Longest answer	回答の最大長
+	Models this provider offers	このプロバイダーのモデル
+	New provider	新しいプロバイダー
+	No API key is saved for this provider. Add one in Preferences > AI assistant.	このプロバイダーの API キーが保存されていません。［環境設定 > AI アシスタント］で追加してください。
+	Open a document first.	先に文書を開いてください。
+	Open a document to use the assistant.	アシスタントを使うには文書を開いてください。
+	Paste your key	キーを貼り付け
+	Saved — type to replace	保存済み — 入力すると置き換え
+	Show or hide the key	キーの表示／非表示
+	Test connection	接続をテスト
+	The answer stopped at the length limit.	回答は長さの上限で途切れました。
+	The provider answered with an error: {detail}	プロバイダーがエラーを返しました: {detail}
+	The provider doesn't know this model or address: {detail}	プロバイダーはこのモデルまたはアドレスを認識しません: {detail}
+	The provider refused the API key: {detail}	プロバイダーが API キーを拒否しました: {detail}
+	The provider's answer couldn't be read: {detail}	プロバイダーの応答を読み取れません: {detail}
+	The provider's rate limit or quota was reached: {detail}	プロバイダーのレート制限またはクォータに達しました: {detail}
+	The request stopped unexpectedly.	リクエストが予期せず停止しました。
+	The system keychain isn't available, so the key is kept only until Pagewise quits.	システムのキーチェーンが使えないため、キーは Pagewise を終了するまでしか保持されません。
+	The system keychain refused: {detail}	システムのキーチェーンが拒否しました: {detail}
+	The text of this document is sent to {provider}.	この文書のテキストは {provider} に送信されます。
+	This address isn't encrypted (http://): the key and the document cross the network as plain text.	このアドレスは暗号化されていません（http://）。キーと文書は平文でネットワークを通ります。
+	This document has no text to send. Scanned pages need Scan & OCR first.	この文書には送信できるテキストがありません。スキャンしたページは先に［スキャンと OCR］が必要です。
+	This provider runs on your computer: the document stays here.	このプロバイダーはお使いのコンピューターで動作します。文書は外に出ません。
+	This provider's settings need attention: {detail}	このプロバイダーの設定を確認してください: {detail}
+	Translate into	翻訳先
+	Translate into {language}	{language}に翻訳
+	Type a question	質問を入力
+	Use this provider	このプロバイダーを使う
+	Waiting for {provider}…	{provider} を待っています…
+	Whole document	文書全体
+	You	あなた
+	no key	キーなし
+	tokens (0: the provider's default)	トークン（0: プロバイダーの既定値）
+	Use the AI service you choose, with your own API key: OpenAI, Anthropic Claude, Google Gemini, Azure OpenAI, DeepSeek, Qwen, a model on your own computer through Ollama, or any OpenAI-compatible service.	お好きな AI サービスをご自分の API キーで使えます: OpenAI、Anthropic Claude、Google Gemini、Azure OpenAI、DeepSeek、Qwen、Ollama で自分のコンピューターで動かすモデル、または OpenAI 互換のサービス。
+	Off until you add a provider. Use your own API key with any AI service; the key is kept in your system's keychain, never in Pagewise's settings. Only the document you ask about is sent, and only when you ask.	プロバイダーを追加するまではオフです。どの AI サービスもご自分の API キーで使えます。キーは Pagewise の設定ではなくシステムのキーチェーンに保存されます。送信されるのは質問した文書だけで、質問したときだけです。
+	OpenAI-compatible	OpenAI 互換
+	Export PDF with outlined text…	テキストをアウトライン化した PDF を書き出す…
+	Save a separate PDF. Outlined page text can no longer be searched, copied, or read by assistive technology.	別の PDF として保存します。アウトライン化したページの文字は検索、コピー、支援技術による読み上げができなくなります。
+	Choose a different file so the original PDF is kept.	元の PDF を保持するため、別のファイルを選んでください。
+	Print readiness	印刷適性チェック
+	Blinds	ブラインド
+	Wipe	ワイプ
+	Dissolve	ディゾルブ
+	Glitter	きらめき
+	Fly	フライ
+	Push	プッシュ
+	Cover	カバー
+	Uncover	アンカバー
+	Fade	フェード
+	Transition duration	切り替え時間
+	Inward	内向き
+	Outward	外向き
+	Opaque background	不透明な背景
+	Advance automatically	自動で次に進む
+	The selected pages have different presentation settings. Applying sets the same values on all of them.	選択したページのプレゼンテーション設定は異なります。適用すると、すべてのページに同じ値が設定されます。
+	The document changed while the dialog was open, so nothing was changed.	ダイアログを開いている間に文書が変更されたため、設定を適用しませんでした。
+	Exported to {path}. Content was omitted on pages {pages}.	{path} に書き出しました。{pages} ページの内容の一部が省略されました。
+	Esc leaves full screen	Esc で全画面表示を終了
+	Full screen fills the screen with one page at a time	全画面表示では 1 ページずつ画面いっぱいに表示
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	オフにすると、Ctrl+L（macOS では ⌘L）でのみ全画面表示を終了します。展示用ディスプレイ向けです。
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	オフにすると、全画面表示でも連続スクロールなどのページ表示を保ちます。
+	locked field	ロックされたフィールド
+	Close the translation	翻訳を閉じる
+	Include the original text	原文を含める
+	Reading the pages…	ページを読み込んでいます…
+	Save as Markdown…	Markdown として保存…
+	Save translation	翻訳を保存
+	The AI assistant is still working on the last request.	AI アシスタントは前のリクエストをまだ処理しています。
+	The answer stopped at the length limit on pages {pages}.	{pages} ページの回答は長さの上限で途切れました。
+	This document is too long to translate at once. Choose Current page, or translate it in parts.	この文書は長すぎて一度に翻訳できません。「現在のページ」を選ぶか、分けて翻訳してください。
+	Translate the selection into {language}	選択したテキストを{language}に翻訳
+	Translating: part {done} of {total}	翻訳中：{total} 部分中 {done} 部分目
+	Translation into {language} · {n} pages	{language}への翻訳 · {n} ページ
+	A Panorama Scholarly Group product	Panorama Scholarly Group の製品
+brand lockup	Pagewise	Pagewise
+	Sends the selected text to the AI provider set up in Preferences	選択したテキストを環境設定で設定した AI プロバイダーに送信します
+	Publish	公開
+	Open, organize and publish your PDFs.	PDF を開き、整理し、公開する。
+	Drop a PDF here, or	ここに PDF をドロップ、または
+	Open file…	ファイルを開く…
+	Content on sheet {list} reaches past the edges this printer can print and may be cut off. Fit or Shrink oversized pages keeps it inside.	用紙 {list} の内容がこのプリンターで印刷できる範囲を超えており、切れる可能性があります。「合わせる」または「大きいページを縮小」を選ぶと範囲内に収まります。
+	Content on sheets {list} reaches past the edges this printer can print and may be cut off. Fit or Shrink oversized pages keeps it inside.	用紙 {list} の内容がこのプリンターで印刷できる範囲を超えており、切れる可能性があります。「合わせる」または「大きいページを縮小」を選ぶと範囲内に収まります。
+	Print to {printer} cancelled. Nothing was sent.	{printer} への印刷をキャンセルしました。何も送信されていません。
+	Cancelling the print to {printer}…	{printer} への印刷をキャンセルしています…
+	Getting the print to {printer} ready…	{printer} への印刷を準備しています…
+	The job is already on its way to {printer}. Cancel it from the printer's queue.	ジョブはすでに {printer} に送信中です。プリンターのキューからキャンセルしてください。
+	Add a document timestamp…	文書にタイムスタンプを追加…
+	Add a document timestamp	文書にタイムスタンプを追加
+	A timestamp server confirms when the document existed in its current form. Only a fingerprint of the file is sent, never its contents.	タイムスタンプサーバーが、文書が現在の形で存在した時刻を証明します。送られるのはファイルの指紋（ハッシュ）だけで、内容は送られません。
+	Timestamp server:	タイムスタンプサーバー:
+	Waiting for the timestamp server…	タイムスタンプサーバーの応答を待っています…
+	Add timestamp…	タイムスタンプを追加…
+	A timestamp is already on its way	タイムスタンプはすでに取得中です
+	This version can't reach a timestamp server	このバージョンはタイムスタンプサーバーに接続できません
+	No timestamp from {server}: {e}	{server} からタイムスタンプを取得できませんでした: {e}
+	Timestamp added and saved to {path}	タイムスタンプを追加して {path} に保存しました
+	Make accessible…	アクセシビリティに対応…
+	Archive documents…	文書をアーカイブ…
+	Make Accessible	アクセシビリティに対応
+	Archive Documents	文書をアーカイブ
+	Recognize text on scanned pages, tag the document, show its title, make the tab order follow the tags, then check it for accessibility.	スキャンしたページの文字を認識し、文書にタグを付け、タイトルを表示し、タブ順序をタグに合わせてから、アクセシビリティをチェックします。
+	Save as PDF/A-2b for long-term keeping. A file that still breaks the standard fails, with what is left to fix.	長期保存のために PDF/A-2b として保存します。それでも規格を満たさないファイルは失敗となり、残っている問題を示します。
+	Set document language	文書の言語を設定
+	Show the document title	文書のタイトルを表示
+	Set tab order from structure	タブ順序を構造に合わせる
+	{name}: {failed} failed, {manual} need a manual check	{name}: 失敗 {failed} 件、手動チェックが必要 {manual} 件
+	; accessibility check: {list}	、アクセシビリティチェック: {list}
+	PDF/UA…	PDF/UA…
+	The document isn't tagged (Make accessible adds tags)	文書にタグがありません（「アクセシビリティに対応」でタグを追加できます）
+	The document doesn't say it is tagged (MarkInfo)	文書がタグ付きであることを示していません（MarkInfo）
+	The document's tags are marked as suspect	文書のタグが疑わしいとマークされています
+	The title isn't in the XMP metadata	タイトルが XMP メタデータにありません
+	The window doesn't show the document's title	ウィンドウに文書のタイトルが表示されません
+	The accessibility check fails: {rule}	アクセシビリティチェックで不合格：{rule}
+	Fix the problems listed first; nothing was changed	先に一覧の問題を修正してください。何も変更されていません
+	The accessibility check couldn't finish: {rule}	アクセシビリティチェックを完了できませんでした：{rule}
+	Document actions…	文書アクション…
+	Set document action	文書アクションを設定
+	Remove document action	文書アクションを削除
+	Document will close	文書を閉じる前
+	Document will save	文書を保存する前
+	Document did save	文書を保存した後
+	Document will print	文書を印刷する前
+	Document did print	文書を印刷した後
+	The document has no PDF/X output intent	文書に PDF/X の出力インテントがありません
+	Page {} has both a trim box and an art box	{} ページに仕上がりサイズとアートサイズの両方があります
+	Page {} has no trim box	{} ページに仕上がりサイズがありません
+	Page {}'s trim box isn't inside its media box	{} ページの仕上がりサイズがメディアサイズの内側にありません
+	The document doesn't say whether it is trapped	文書にトラッピングの有無が示されていません
+	The document has no file identifier	文書にファイル識別子がありません
+	The document has JavaScript or additional actions	文書に JavaScript または追加アクションがあります
+	Analyze	分析
+	Copy report	レポートをコピー
+	Preflight…	プリフライト…
+	Profile:	プロファイル:
+	Copied to the clipboard	クリップボードにコピーしました
+print colour	Color	カラー
+	This printer prints in black and white only.	このプリンターは白黒でのみ印刷します。
+	Show reading order	読み上げ順序を表示
+	Number each tag on the page in the order a screen reader reads it. Click a number to select its tag.	スクリーンリーダーが読み上げる順にページ上の各タグへ番号を付けます。番号をクリックするとそのタグを選択します。
+	Export to spreadsheet…	スプレッドシートに書き出し…
+	Area: {a}	面積: {a}
+	Click the first place to begin.	最初の地点をクリックして始めます。
+	Coordinate system: {name}	座標系: {name}
+	Copy coordinates	座標をコピー
+	Distance: {d}	距離: {d}
+	Last place: {place}	最後の地点: {place}
+	Point at the map to see the latitude and longitude. Click places to measure the distance between them on the earth; three or more give the area. Backspace removes a place, Escape starts again.	地図を指すと緯度と経度が表示されます。地点をクリックすると地球上の距離を測ります。3 点以上で面積も出ます。Backspace で地点を取り消し、Esc でやり直します。
+	Pointer: {place}	ポインター: {place}
+	This page has no map with geographic coordinates.	このページには地理座標付きの地図がありません。
+	An embedded index keeps the text of every page inside the PDF, so Find goes to the pages that hold a word first.	埋め込みインデックスは各ページのテキストを PDF 内に保持し、検索が語を含むページを先に読むようにします。
+	Embed index	インデックスを埋め込む
+	Embed search index	検索インデックスを埋め込む
+	Making the index stopped unexpectedly.	インデックスの作成が予期せず停止しました。
+	Reading page {n} of {total}…	{total} ページ中 {n} ページ目を読み込み中…
+	Remove index	インデックスを削除
+	Remove search index	検索インデックスを削除
+	The document changed while its index was being made. Make it again.	インデックスの作成中に文書が変更されました。もう一度作成してください。
+	The embedded index covers all {n} pages.	埋め込みインデックスは全 {n} ページを含みます。
+	The embedded index is out of date: {n} pages changed since it was made. Find reads those pages as usual.	埋め込みインデックスは古くなっています。作成後に {n} ページが変更されました。それらのページは通常どおり検索されます。
+	The embedded index was removed. Save the document to keep the change.	埋め込みインデックスを削除しました。変更を残すには文書を保存してください。
+	The index couldn't be added to the document.	インデックスを文書に追加できませんでした。
+	The index of {n} pages is in the document. Save it to keep the index.	{n} ページ分のインデックスを文書に追加しました。インデックスを残すには保存してください。
+	This document has no embedded index.	この文書には埋め込みインデックスがありません。
+	Update index	インデックスを更新
+	Above {limit}%: {share}% of the page	{limit}% 超：ページの {share}%
+	C {c}%  M {m}%  Y {y}%  K {k}%  Total {t}%	C {c}%  M {m}%  Y {y}%  K {k}%  合計 {t}%
+	Highest total ink: {t}%	最大総インキ量：{t}%
+	Mark total ink above	総インキ量がこれを超える箇所を表示
+	Output preview…	出力プレビュー…
+	Page average: {ink}	ページ平均：{ink}
+	Page {n}, separated for {condition}.	{n} ページ、{condition} 向けに分版。
+	Point at the page to read its ink.	ページをポイントするとインキ量が表示されます。
+	Simulated from the page as shown: spot inks appear through their process equivalents.	表示中のページから模擬：特色はプロセスカラー換算で表示されます。
+	Under the pointer: {ink}	ポインター位置：{ink}
+	The output preview stopped unexpectedly.	出力プレビューが予期せず停止しました。
+	Ink preview of the page. Use the arrow keys to read the ink at a point.	ページのインキのプレビュー。矢印キーで任意の位置のインキ量を読み取れます。
+	At the marker: {ink}	マーカーの位置：{ink}
+	EPS (.eps), first page only	EPS（.eps）、最初のページのみ
+	Each page becomes a picture at this resolution, so its text can't be searched or copied in the PostScript.	各ページはこの解像度の画像になるため、PostScript 内でテキストを検索・コピーできません。
+	Export to PostScript	PostScript に書き出し
+	Exported page {n} as EPS	{n} ページを EPS に書き出しました
+	PostScript (.ps)	PostScript（.ps）
+	Exported 1 page as PostScript	1 ページを PostScript に書き出しました
+	Exported {n} pages as PostScript	{n} ページを PostScript に書き出しました
+	Add certificate…	証明書を追加…
+	Only these recipients can open the copy, with their digital IDs. The document you have open stays as it is.	このコピーを開けるのは、デジタル ID を持つこれらの受信者だけです。開いている文書はそのままです。
+	Save encrypted copy	暗号化したコピーを保存
+	Save encrypted copy…	暗号化したコピーを保存…
+	{name} (encrypted).pdf	{name}（暗号化）.pdf
+	No certificate could be read from {name}.	{name} から証明書を読み取れませんでした。
+	{name} has no RSA key, which certificate encryption needs.	{name} には証明書による暗号化に必要な RSA 鍵がありません。
+	Saved an encrypted copy to {path}	暗号化したコピーを {path} に保存しました
