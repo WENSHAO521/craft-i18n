@@ -4578,3 +4578,7 @@ print colour	Color	Colorido
 	No certificate could be read from {name}.	Nenhum certificado pôde ser lido de {name}.
 	{name} has no RSA key, which certificate encryption needs.	{name} não tem chave RSA, necessária para a criptografia com certificado.
 	Saved an encrypted copy to {path}	Cópia criptografada salva em {path}
+	“{action}” didn't finish because of an internal problem. Your documents are unchanged.	“{action}” não foi concluído devido a um problema interno. Seus documentos não foram alterados.
+	Something didn't finish because of an internal problem. Unsaved changes were kept for recovery.	Uma operação não foi concluída devido a um problema interno. As alterações não salvas foram mantidas para recuperação.
+	Something didn't finish because of an internal problem.	Uma operação não foi concluída devido a um problema interno.
+	Copy details	Copiar detalhes
