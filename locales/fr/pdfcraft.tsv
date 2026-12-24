@@ -4906,3 +4906,7 @@ print colour	Color	Couleur
 	No certificate could be read from {name}.	Aucun certificat n’a pu être lu dans {name}.
 	{name} has no RSA key, which certificate encryption needs.	{name} n’a pas de clé RSA, nécessaire au chiffrement par certificat.
 	Saved an encrypted copy to {path}	Copie chiffrée enregistrée dans {path}
+	“{action}” didn't finish because of an internal problem. Your documents are unchanged.	« {action} » n'a pas abouti en raison d'un problème interne. Vos documents n'ont pas été modifiés.
+	Something didn't finish because of an internal problem. Unsaved changes were kept for recovery.	Une opération n'a pas abouti en raison d'un problème interne. Les modifications non enregistrées ont été conservées pour la récupération.
+	Something didn't finish because of an internal problem.	Une opération n'a pas abouti en raison d'un problème interne.
+	Copy details	Copier les détails

@@ -4328,3 +4328,7 @@ print colour	Color	彩色
 	No certificate could be read from {name}.	无法从 {name} 读取证书。
 	{name} has no RSA key, which certificate encryption needs.	{name} 没有证书加密所需的 RSA 密钥。
 	Saved an encrypted copy to {path}	已将加密副本保存到 {path}
+	“{action}” didn't finish because of an internal problem. Your documents are unchanged.	“{action}”因内部问题未能完成。你的文档没有变动。
+	Something didn't finish because of an internal problem. Unsaved changes were kept for recovery.	因内部问题，有项操作未能完成。未保存的更改已保留，可供恢复。
+	Something didn't finish because of an internal problem.	因内部问题，有项操作未能完成。
+	Copy details	复制详细信息
