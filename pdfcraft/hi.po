@@ -2705,6 +2705,9 @@ msgstr "पहले टिप्पणियाँ कॉपी करें"
 msgid "Copy coordinates"
 msgstr ""
 
+msgid "Copy details"
+msgstr ""
+
 msgid "Copy example"
 msgstr ""
 
@@ -11038,6 +11041,12 @@ msgstr "कुछ पृष्ठों में गिनने योग्�
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr ""
 
+msgid "Something didn't finish because of an internal problem."
+msgstr ""
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr ""
+
 msgid "Sort comments by:"
 msgstr "टिप्पणियाँ इसके अनुसार क्रमबद्ध करें:"
 
@@ -14700,6 +14709,9 @@ msgstr "ΔLOC"
 
 msgid "— (protection is applied when you save)"
 msgstr "— (सुरक्षा सहेजने पर लागू होती है)"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr ""
 
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "“{name}” खोले जाने या अंतिम बार सहेजे जाने के बाद डिस्क पर बदल गई है। अभी सहेजने पर वह नया संस्करण इस संस्करण से बदल जाएगा।"

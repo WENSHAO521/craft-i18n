@@ -2705,6 +2705,9 @@ msgstr "Copiez d’abord des commentaires"
 msgid "Copy coordinates"
 msgstr "Copier les coordonnées"
 
+msgid "Copy details"
+msgstr "Copier les détails"
+
 msgid "Copy example"
 msgstr "Copier l'exemple"
 
@@ -11038,6 +11041,12 @@ msgstr "Certaines pages ne contiennent aucun texte à compter. Les images numér
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "Certains masques de transparence ou motifs nécessitent une vérification de visibilité avant l’accrochage."
 
+msgid "Something didn't finish because of an internal problem."
+msgstr "Une opération n'a pas abouti en raison d'un problème interne."
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr "Une opération n'a pas abouti en raison d'un problème interne. Les modifications non enregistrées ont été conservées pour la récupération."
+
 msgid "Sort comments by:"
 msgstr "Trier les commentaires par :"
 
@@ -14700,6 +14709,9 @@ msgstr "ΔLOC"
 
 msgid "— (protection is applied when you save)"
 msgstr "— (la protection est appliquée à l'enregistrement)"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr "« {action} » n'a pas abouti en raison d'un problème interne. Vos documents n'ont pas été modifiés."
 
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "« {name} » a été modifié sur le disque après son ouverture ou son dernier enregistrement. Enregistrer maintenant remplace cette version plus récente par celle-ci."

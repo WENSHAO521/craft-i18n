@@ -2704,6 +2704,9 @@ msgstr "먼저 주석을 복사하세요"
 msgid "Copy coordinates"
 msgstr "좌표 복사"
 
+msgid "Copy details"
+msgstr "세부 정보 복사"
+
 msgid "Copy example"
 msgstr ""
 
@@ -11034,6 +11037,12 @@ msgstr "일부 페이지에 계산 가능한 텍스트가 없습니다. 스캔�
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr ""
 
+msgid "Something didn't finish because of an internal problem."
+msgstr "내부 문제로 작업을 마치지 못했습니다."
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr "내부 문제로 작업을 마치지 못했습니다. 저장하지 않은 변경 사항은 복구할 수 있도록 보관했습니다."
+
 msgid "Sort comments by:"
 msgstr "주석 정렬 기준:"
 
@@ -14671,6 +14680,9 @@ msgstr "Δ코드 줄"
 
 msgid "— (protection is applied when you save)"
 msgstr "— (저장할 때 보호가 적용됨)"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr "내부 문제로 \"{action}\" 작업을 마치지 못했습니다. 문서는 변경되지 않았습니다."
 
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "“{name}” 파일이 열리거나 마지막으로 저장된 후 디스크에서 변경되었습니다. 지금 저장하면 디스크의 최신 버전이 이 버전으로 대체됩니다."

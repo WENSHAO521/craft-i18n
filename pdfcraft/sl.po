@@ -2707,6 +2707,9 @@ msgstr "Najprej kopirajte komentarje"
 msgid "Copy coordinates"
 msgstr ""
 
+msgid "Copy details"
+msgstr ""
+
 msgid "Copy example"
 msgstr ""
 
@@ -11046,6 +11049,12 @@ msgstr "Nekatere strani ne vsebujejo besedila za štetje. Optično prebrane slik
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr ""
 
+msgid "Something didn't finish because of an internal problem."
+msgstr ""
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr ""
+
 msgid "Sort comments by:"
 msgstr "Razvrsti komentarje po:"
 
@@ -14758,6 +14767,9 @@ msgstr "ΔLOC"
 
 msgid "— (protection is applied when you save)"
 msgstr "— (zaščita se uporabi ob shranjevanju)"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr ""
 
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "»{name}« se je na disku spremenila po odprtju ali zadnjem shranjevanju. Shranjevanje zdaj zamenja to novejšo različico s to."

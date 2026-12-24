@@ -2704,6 +2704,9 @@ msgstr "请先复制注释"
 msgid "Copy coordinates"
 msgstr "复制坐标"
 
+msgid "Copy details"
+msgstr "复制详细信息"
+
 msgid "Copy example"
 msgstr ""
 
@@ -11034,6 +11037,12 @@ msgstr "部分页面没有可统计的文本。扫描图像需要先进行OCR识
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "部分软蒙版或图案填充需要在吸附前检查可见性。"
 
+msgid "Something didn't finish because of an internal problem."
+msgstr "因内部问题，有项操作未能完成。"
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr "因内部问题，有项操作未能完成。未保存的更改已保留，可供恢复。"
+
 msgid "Sort comments by:"
 msgstr "注释排序依据："
 
@@ -14671,6 +14680,9 @@ msgstr "净增行"
 
 msgid "— (protection is applied when you save)"
 msgstr "—（保存时应用保护）"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr "“{action}”因内部问题未能完成。你的文档没有变动。"
 
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "“{name}”在打开或上次保存后已在磁盘上更改。现在保存会用此版本替换那个较新的版本。"

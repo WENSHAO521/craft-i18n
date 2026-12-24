@@ -2706,6 +2706,9 @@ msgstr "Сначала скопируйте комментарии"
 msgid "Copy coordinates"
 msgstr ""
 
+msgid "Copy details"
+msgstr ""
+
 msgid "Copy example"
 msgstr ""
 
@@ -11042,6 +11045,12 @@ msgstr "На некоторых страницах нет текста для п
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "Для некоторых мягких масок или заливок узором требуется проверка видимости перед привязкой."
 
+msgid "Something didn't finish because of an internal problem."
+msgstr ""
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr ""
+
 msgid "Sort comments by:"
 msgstr "Сортировать комментарии по:"
 
@@ -14729,6 +14738,9 @@ msgstr "Δстрок"
 
 msgid "— (protection is applied when you save)"
 msgstr "— (защита применяется при сохранении)"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr ""
 
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "«{name}» был изменён на диске после открытия или последнего сохранения. Сохранение сейчас заменит ту более новую версию этой."

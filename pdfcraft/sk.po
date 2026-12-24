@@ -3556,6 +3556,9 @@ msgstr "Najprv skopírujte komentáre"
 msgid "Copy coordinates"
 msgstr ""
 
+msgid "Copy details"
+msgstr ""
+
 #, fuzzy
 msgid "Copy example"
 msgstr "Kopírovať príklad"
@@ -14532,6 +14535,12 @@ msgstr "Niektoré strany neobsahujú spočítateľný text. Naskenované obrázk
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "Pri niektorých mäkkých maskách alebo vzorových výplniach treba pred prichytávaním skontrolovať viditeľnosť."
 
+msgid "Something didn't finish because of an internal problem."
+msgstr ""
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr ""
+
 #, fuzzy
 msgid "Sort comments by:"
 msgstr "Zoradiť komentáre podľa:"
@@ -19328,6 +19337,9 @@ msgstr "ΔLOC"
 #, fuzzy
 msgid "— (protection is applied when you save)"
 msgstr "— (ochrana sa použije pri uložení)"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr ""
 
 #, fuzzy
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."

@@ -2704,6 +2704,9 @@ msgstr "先にコメントをコピーしてください"
 msgid "Copy coordinates"
 msgstr "座標をコピー"
 
+msgid "Copy details"
+msgstr "詳細をコピー"
+
 msgid "Copy example"
 msgstr "例をコピー"
 
@@ -11034,6 +11037,12 @@ msgstr "一部のページには集計できるテキストがありません。
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "一部のソフトマスクやパターンは、スナップ前に表示状態の確認が必要です。"
 
+msgid "Something didn't finish because of an internal problem."
+msgstr "内部の問題により操作を完了できませんでした。"
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr "内部の問題により操作を完了できませんでした。保存していない変更は復元できるように保持されています。"
+
 msgid "Sort comments by:"
 msgstr "注釈の並べ替え:"
 
@@ -14671,6 +14680,9 @@ msgstr "ΔLOC"
 
 msgid "— (protection is applied when you save)"
 msgstr "—（保護は保存時に適用されます）"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr "内部の問題により「{action}」を完了できませんでした。文書は変更されていません。"
 
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "「{name}」は開いた後または最後に保存した後にディスク上で変更されました。今保存すると、その新しい版がこの版で置き換えられます。"

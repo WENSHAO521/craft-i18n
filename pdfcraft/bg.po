@@ -2705,6 +2705,9 @@ msgstr "Първо копирайте коментари"
 msgid "Copy coordinates"
 msgstr ""
 
+msgid "Copy details"
+msgstr ""
+
 msgid "Copy example"
 msgstr ""
 
@@ -11038,6 +11041,12 @@ msgstr "Някои страници не съдържат текст за пре
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr ""
 
+msgid "Something didn't finish because of an internal problem."
+msgstr ""
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr ""
+
 msgid "Sort comments by:"
 msgstr "Сортирай коментарите по:"
 
@@ -14700,6 +14709,9 @@ msgstr "ΔLOC"
 
 msgid "— (protection is applied when you save)"
 msgstr "— (защитата се прилага при записване)"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr ""
 
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "„{name}“ беше променен на диска след отварянето или последното записване. Записването сега заменя тази по-нова версия с настоящата."

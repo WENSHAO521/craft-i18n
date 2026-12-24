@@ -2705,6 +2705,9 @@ msgstr ""
 msgid "Copy coordinates"
 msgstr ""
 
+msgid "Copy details"
+msgstr ""
+
 msgid "Copy example"
 msgstr ""
 
@@ -11038,6 +11041,12 @@ msgstr "کچھ صفحات میں قابلِ شمار متن نہیں۔ اسکی�
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr ""
 
+msgid "Something didn't finish because of an internal problem."
+msgstr ""
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr ""
+
 msgid "Sort comments by:"
 msgstr "تبصرے ترتیب دیں:"
 
@@ -14700,6 +14709,9 @@ msgstr "ΔLOC"
 
 msgid "— (protection is applied when you save)"
 msgstr "— (محفوظ کرنے پر حفاظت لاگو ہوگی)"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr ""
 
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "“{name}” کھولنے یا آخری بار محفوظ کرنے کے بعد ڈسک پر بدل گئی ہے۔ ابھی محفوظ کرنے سے اس نئے نسخے کی جگہ یہ نسخہ آ جائے گا۔"

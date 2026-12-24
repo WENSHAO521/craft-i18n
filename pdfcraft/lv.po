@@ -2706,6 +2706,9 @@ msgstr "Vispirms nokopējiet komentārus"
 msgid "Copy coordinates"
 msgstr ""
 
+msgid "Copy details"
+msgstr ""
+
 msgid "Copy example"
 msgstr "Kopēt piemēru"
 
@@ -11042,6 +11045,12 @@ msgstr "Dažās lapās nav skaitāma teksta. Skenētiem attēliem vispirms vajad
 msgid "Some soft masks or pattern paints need a visibility check before snapping."
 msgstr "Dažām mīkstajām maskām vai rakstu krāsojumiem pirms piesaistes jāpārbauda redzamība."
 
+msgid "Something didn't finish because of an internal problem."
+msgstr ""
+
+msgid "Something didn't finish because of an internal problem. Unsaved changes were kept for recovery."
+msgstr ""
+
 msgid "Sort comments by:"
 msgstr "Kārtot komentārus pēc:"
 
@@ -14729,6 +14738,9 @@ msgstr "ΔLOC"
 
 msgid "— (protection is applied when you save)"
 msgstr "— (aizsardzība tiek lietota, kad saglabājat)"
+
+msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
+msgstr ""
 
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "„{name}” diskā mainījās pēc atvēršanas vai pēdējās saglabāšanas. Saglabājot tagad, šī jaunākā versija tiks aizstāta ar šo."
