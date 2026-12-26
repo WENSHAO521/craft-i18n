@@ -4414,3 +4414,4 @@ print colour	Color	Couleur
 	Something didn't finish because of an internal problem. Unsaved changes were kept for recovery.	Une opération n'a pas abouti en raison d'un problème interne. Les modifications non enregistrées ont été conservées pour la récupération.
 	Something didn't finish because of an internal problem.	Une opération n'a pas abouti en raison d'un problème interne.
 	Copy details	Copier les détails
+	“{action}” didn't work: {reason}	« {action} » n'a pas fonctionné : {reason}

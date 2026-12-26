@@ -4582,3 +4582,4 @@ print colour	Color	Colorido
 	Something didn't finish because of an internal problem. Unsaved changes were kept for recovery.	Uma operação não foi concluída devido a um problema interno. As alterações não salvas foram mantidas para recuperação.
 	Something didn't finish because of an internal problem.	Uma operação não foi concluída devido a um problema interno.
 	Copy details	Copiar detalhes
+	“{action}” didn't work: {reason}	“{action}” não funcionou: {reason}

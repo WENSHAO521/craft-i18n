@@ -4358,3 +4358,4 @@ print colour	Color	カラー
 	Something didn't finish because of an internal problem. Unsaved changes were kept for recovery.	内部の問題により操作を完了できませんでした。保存していない変更は復元できるように保持されています。
 	Something didn't finish because of an internal problem.	内部の問題により操作を完了できませんでした。
 	Copy details	詳細をコピー
+	“{action}” didn't work: {reason}	「{action}」を実行できませんでした: {reason}

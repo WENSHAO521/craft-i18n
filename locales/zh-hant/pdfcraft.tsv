@@ -4261,3 +4261,4 @@ print colour	Color	彩色
 	Something didn't finish because of an internal problem. Unsaved changes were kept for recovery.	因內部問題，有項操作未能完成。未儲存的變更已保留，可供復原。
 	Something didn't finish because of an internal problem.	因內部問題，有項操作未能完成。
 	Copy details	複製詳細資訊
+	“{action}” didn't work: {reason}	「{action}」沒有完成：{reason}
