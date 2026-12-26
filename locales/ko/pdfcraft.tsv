@@ -3934,3 +3934,4 @@ print colour	Color	컬러
 	Something didn't finish because of an internal problem. Unsaved changes were kept for recovery.	내부 문제로 작업을 마치지 못했습니다. 저장하지 않은 변경 사항은 복구할 수 있도록 보관했습니다.
 	Something didn't finish because of an internal problem.	내부 문제로 작업을 마치지 못했습니다.
 	Copy details	세부 정보 복사
+	“{action}” didn't work: {reason}	"{action}" 작업을 하지 못했습니다: {reason}
