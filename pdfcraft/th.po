@@ -14684,6 +14684,9 @@ msgstr "— (การป้องกันจะมีผลเมื่อค�
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr ""
 
+msgid "“{action}” didn't work: {reason}"
+msgstr ""
+
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "“{name}” ถูกเปลี่ยนแปลงบนดิสก์หลังจากเปิดหรือบันทึกครั้งล่าสุด ถ้าบันทึกตอนนี้ รุ่นที่ใหม่กว่านั้นจะถูกแทนที่ด้วยรุ่นนี้"
 

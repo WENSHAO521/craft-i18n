@@ -14713,6 +14713,9 @@ msgstr "— (la protection est appliquée à l'enregistrement)"
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr "« {action} » n'a pas abouti en raison d'un problème interne. Vos documents n'ont pas été modifiés."
 
+msgid "“{action}” didn't work: {reason}"
+msgstr "« {action} » n'a pas fonctionné : {reason}"
+
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "« {name} » a été modifié sur le disque après son ouverture ou son dernier enregistrement. Enregistrer maintenant remplace cette version plus récente par celle-ci."
 

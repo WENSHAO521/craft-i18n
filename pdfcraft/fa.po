@@ -14713,6 +14713,9 @@ msgstr "— (محافظت هنگام ذخیره اعمال می‌شود)"
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr ""
 
+msgid "“{action}” didn't work: {reason}"
+msgstr ""
+
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "«{name}» پس از باز شدن یا آخرین ذخیره، روی دیسک تغییر کرده است. ذخیره کردن اکنون آن نگارش جدید‌تر را با این یکی جایگزین می‌کند."
 

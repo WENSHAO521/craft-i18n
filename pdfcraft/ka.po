@@ -14713,6 +14713,9 @@ msgstr "— (დაცვა შენახვისას გამოიყ�
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr ""
 
+msgid "“{action}” didn't work: {reason}"
+msgstr ""
+
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "„{name}“ დისკზე შეიცვალა მისი გახსნის ან ბოლო შენახვის შემდეგ. თუ ახლა შეინახავთ, ის ახალი ვერსია ამით ჩანაცვლდება."
 

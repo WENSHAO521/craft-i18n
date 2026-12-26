@@ -14713,6 +14713,9 @@ msgstr "— (la protección se aplica al guardar)"
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr "«{action}» no se completó debido a un problema interno. Tus documentos no han cambiado."
 
+msgid "“{action}” didn't work: {reason}"
+msgstr "«{action}» no funcionó: {reason}"
+
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "«{name}» cambió en el disco después de abrirse o guardarse por última vez. Guardar ahora reemplaza esa versión más reciente por esta."
 

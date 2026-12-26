@@ -14684,6 +14684,9 @@ msgstr "— (저장할 때 보호가 적용됨)"
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr "내부 문제로 \"{action}\" 작업을 마치지 못했습니다. 문서는 변경되지 않았습니다."
 
+msgid "“{action}” didn't work: {reason}"
+msgstr "\"{action}\" 작업을 하지 못했습니다: {reason}"
+
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "“{name}” 파일이 열리거나 마지막으로 저장된 후 디스크에서 변경되었습니다. 지금 저장하면 디스크의 최신 버전이 이 버전으로 대체됩니다."
 

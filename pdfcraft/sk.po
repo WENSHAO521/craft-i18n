@@ -19341,6 +19341,9 @@ msgstr "— (ochrana sa použije pri uložení)"
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr ""
 
+msgid "“{action}” didn't work: {reason}"
+msgstr ""
+
 #, fuzzy
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "Súbor „{name}“ sa po otvorení alebo poslednom uložení na disku zmenil. Uložením nahradíte novšiu verziu touto verziou."

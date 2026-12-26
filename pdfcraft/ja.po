@@ -14684,6 +14684,9 @@ msgstr "—（保護は保存時に適用されます）"
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr "内部の問題により「{action}」を完了できませんでした。文書は変更されていません。"
 
+msgid "“{action}” didn't work: {reason}"
+msgstr "「{action}」を実行できませんでした: {reason}"
+
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "「{name}」は開いた後または最後に保存した後にディスク上で変更されました。今保存すると、その新しい版がこの版で置き換えられます。"
 

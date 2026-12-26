@@ -14742,6 +14742,9 @@ msgstr "— (protecția se aplică la salvare)"
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr ""
 
+msgid "“{action}” didn't work: {reason}"
+msgstr ""
+
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "„{name}” s-a modificat pe disc după ce a fost deschis sau salvat ultima dată. Salvarea acum înlocuiește acea versiune mai nouă cu aceasta."
 

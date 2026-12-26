@@ -14713,6 +14713,9 @@ msgstr "— (der Schutz wird beim Speichern angewendet)"
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr "„{action}“ wurde wegen eines internen Problems nicht abgeschlossen. Deine Dokumente sind unverändert."
 
+msgid "“{action}” didn't work: {reason}"
+msgstr "„{action}“ hat nicht funktioniert: {reason}"
+
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "„{name}“ wurde auf dem Datenträger geändert, seit es geöffnet oder zuletzt gespeichert wurde. Speichern ersetzt diese neuere Version durch diese hier."
 

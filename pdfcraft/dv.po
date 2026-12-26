@@ -14713,6 +14713,9 @@ msgstr "— (ރައްކާކުރާއިރު ހިމާޔަތް ހިންގޭނެ)"
 msgid "“{action}” didn't finish because of an internal problem. Your documents are unchanged."
 msgstr ""
 
+msgid "“{action}” didn't work: {reason}"
+msgstr ""
+
 msgid "“{name}” changed on disk after it was opened or last saved. Saving now replaces that newer version with this one."
 msgstr "“{name}” ހުޅުވުމަށް ފަހު ނުވަތަ އެންމެ ފަހުން ރައްކާކުރުމަށް ފަހު ޑިސްކުގައި ބަދަލުވެއްޖެ. މިހާރު ރައްކާކުރެއްޔާ އެ އައު ވަރޝަންގެ ބަދަލުގައި މި ވަރޝަން ބަހައްޓާނެ."
 
